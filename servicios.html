@@ -9,6 +9,46 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;800&display=swap" rel="stylesheet" />
   <script src="https://kit.fontawesome.com/a2e5e6ea7c.js" crossorigin="anonymous"></script>
+  <style>
+    .gallery {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 1rem;
+      padding: 2rem;
+      max-width: 1200px;
+      margin: 0 auto;
+    }
+
+    .gallery img {
+      width: 100%;
+      height: 200px;
+      object-fit: cover;
+      border-radius: 10px;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+      transition: transform 0.3s ease;
+    }
+
+    .gallery img:hover {
+      transform: scale(1.03);
+    }
+
+    .about {
+      max-width: 900px;
+      margin: auto;
+      padding: 2rem;
+      text-align: center;
+    }
+
+    .about ul {
+      list-style: disc;
+      text-align: left;
+      padding-left: 2rem;
+    }
+
+    .cta-btn:hover {
+      background-color: #3c9441;
+    }
+  </style>
 </head>
 <body>
   <header class="navbar">
@@ -39,13 +79,26 @@
     <p>Todos nuestros servicios están pensados para fomentar la reconexión con uno mismo y con la Madre Tierra, en un entorno natural y tranquilo.</p>
   </section>
 
-  <section class="cta">
-    <h2>¿Te gustaría conocer más sobre nuestros servicios?</h2>
-    <a href="contacto.html" class="btn cta-btn">Contáctanos</a>
+  <section class="gallery" aria-label=>
+    <img src="Images/1.avif" alt=/>
+    <img src="Images/2.avif" alt=/>
+    <img src="Images/3.jpeg" alt=/>
+    <img src="Images/5.avif" alt=/>
   </section>
 
-  <footer>
-    <p>© 2025 Eco-finca El Recreo · Pitalito, Colombia ·</p>
-  </footer>
+<section class="cta">
+  <h2>¿Listo para vivir una experiencia transformadora?</h2>
+  <a href="https://wa.me/573157433353?text=¡Hola!%20Quiero%20más%20información%20sobre%20la%20Eco-finca%20El%20Recreo." 
+     class="btn cta-btn" 
+     target="_blank" 
+     rel="noopener noreferrer">
+     Contáctanos
+  </a>
+</section>
+
+    <footer>
+      <p>© 2025 Eco-finca El Recreo · Pitalito, Colombia ·</p>
+    </footer>
+  </main>
 </body>
 </html>
